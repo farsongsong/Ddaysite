@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>수능 카운트다운</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrapper">
+    <!-- 왼쪽 사이드바: 탐구 과목 -->
+    <div class="sidebar">
+      <h3>탐구 과목 선택</h3>
+      <label>탐구1:
+        <select id="subject1"></select>
+      </label><br>
+      <label>탐구2:
+        <select id="subject2"></select>
+      </label><br>
+      <label>제2외국어/한문:
+        <select id="subject3"></select>
+      </label><br>
+      <button onclick="saveSubjects()">저장</button>
+    </div>
+
+    <!-- 중앙: 4줄 세트 -->
+    <div class="main">
+      <div class="main-content">
+        <div class="dday" id="countdown"></div>
+        <div class="time-now" id="currentTime"></div>
+        <div class="status" id="examStatus"></div>
+        <div class="session" id="sessionTimer"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 동기부여: 맨 아래 -->
+  <div class="motivation" id="motivation"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

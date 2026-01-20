@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  font-family: 'Apple SD Gothic Neo', sans-serif;
+  background: #111;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.wrapper {
+  display: flex;
+  flex: 1;
+}
+
+.sidebar {
+  text-align: left;
+  background: #222;
+  padding: 20px;
+  border-radius: 10px;
+  min-width: 220px;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-content {
+  text-align: center;
+}
+
+.dday { font-size: 3em; margin: 10px 0; color: #00e0ff; font-weight: bold; }
+.time-now { font-size: 4em; margin: 10px 0; font-weight: bold; }
+.status { font-size: 3em; margin: 10px 0; }
+.session { font-size: 2.5em; color: #ff5050; margin: 5px 0; }
+
+select {
+  font-size: 1em;
+  padding: 5px;
+  margin: 5px 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+button {
+  padding: 6px 12px;
+  font-size: 1em;
+  margin-top: 10px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.motivation {
+  font-size: 1.5em;
+  margin-top: auto; /* 아래쪽 밀기 */
+  text-align: center;
+  color: #ffa;
+  padding: 20px 0;
+}
